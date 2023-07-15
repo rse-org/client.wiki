@@ -40,6 +40,7 @@ Platform specific guides for local development.
 - [Android](https://github.com/PrimeTimeTran/f-RSE/wiki/Android)
 - [iOS](https://github.com/PrimeTimeTran/f-RSE/wiki/iOS)
 - [Web](https://github.com/PrimeTimeTran/f-RSE/wiki/Web)
+- [Firebase](https://github.com/PrimeTimeTran/f-RSE/wiki/Firebase)
 
 ## Dev Workflow
 
