@@ -14,6 +14,6 @@ Tips & tricks for Android
 
 - How to fix missing device/events while using Firebase live debug view.
   - [Enable live debugging of events](https://stackoverflow.com/questions/42769236/firebase-analytics-debug-view-does-not-show-anything):
-    - `adb shell setprop debug.firebase.analytics.app 231022961791`
-    - `adb shell setprop debug.firebase.analytics.app com.example.rse`
+    <!-- Works as of 7/16/23 -->
+    - `adb shell setprop debug.firebase.analytics.app com.primetimetran.rse.dev`
   - Restart emulator

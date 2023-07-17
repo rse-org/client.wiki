@@ -1,17 +1,18 @@
 # Product
 
-- [Home](https://github.com/PrimeTimeTran/f-RSE/wiki)
-- [Project Management](https://github.com/PrimeTimeTran/f-RSE/wiki/Project-Management)
-- [Git Workflow](https://github.com/PrimeTimeTran/f-RSE/wiki/workflow)
-- [Release](https://github.com/PrimeTimeTran/f-RSE/wiki/release)
+- [Home](https://github.com/rse-org/client/wiki)
+- [Project Management](https://github.com/rse-org/client/wiki/Project-Management)
+- [Git Workflow](https://github.com/rse-org/client/wiki/workflow)
+- [Release](https://github.com/rse-org/client/wiki/release)
 
 ## Development
 
-- [Android Studio](https://github.com/PrimeTimeTran/f-RSE/wiki/Android-Studio)
-- [Android](https://github.com/PrimeTimeTran/f-RSE/wiki/android)
-- [iOS](https://github.com/PrimeTimeTran/f-RSE/wiki/iOS)
-- [Web](https://github.com/PrimeTimeTran/f-RSE/wiki/web)
+- [Android Studio](https://github.com/rse-org/client/wiki/Android-Studio)
+- [Android](https://github.com/rse-org/client/wiki/android)
+- [iOS](https://github.com/rse-org/client/wiki/iOS)
+- [Web](https://github.com/rse-org/client/wiki/web)
+- [Firebase](https://github.com/rse-org/client/wiki/Firebase)
 
 ## References
 
-- [Useful links](https://github.com/PrimeTimeTran/f-RSE/wiki/references)
+- [Useful links](https://github.com/rse-org/client/wiki/references)
