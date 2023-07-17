@@ -37,10 +37,10 @@ The most important packages/dependencies used.
 
 Platform specific guides for local development.
 
-- [Android](https://github.com/PrimeTimeTran/f-RSE/wiki/Android)
-- [iOS](https://github.com/PrimeTimeTran/f-RSE/wiki/iOS)
-- [Web](https://github.com/PrimeTimeTran/f-RSE/wiki/Web)
-- [Firebase](https://github.com/PrimeTimeTran/f-RSE/wiki/Firebase)
+- [Android](https://github.com/rse-org/client/wiki/Android)
+- [iOS](https://github.com/rse-org/client/wiki/iOS)
+- [Web](https://github.com/rse-org/client/wiki/Web)
+- [Firebase](https://github.com/rse-org/client/wiki/Firebase)
 
 ## Dev Workflow
 
