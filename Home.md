@@ -47,19 +47,6 @@ Platform specific guides for local development.
 
 ## Dev Workflow
 
-A 10,000 ft overview of how we develop, merge, and release.
-
-- Branch from `develop`:
-  - Name feature branch with pattern `issues/issue-number`.
-  - Open PR into `develop` when work done.
-- Branch from `develop`:
-  - Name `release` branch with semantic version `release/*.*.*`. For example `release/1.0.0`.
-  - Tag branch with version.
-- Merge release into `main`.
-- Releasing:
-  - Netlify builds and releases to prod web.
-  - A [Github action](https://github.com/features/actions) uses Firebase [app distribution](https://firebase.google.com/docs/app-distribution) to to distribute iOS & Android apps.
-
 ## Tools
 
 Our commonly used tools. Feel free to use others but we currently like these.

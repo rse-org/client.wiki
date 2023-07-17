@@ -2,6 +2,4 @@
 
 ## Story Points
 
-![Preview](./assets/story%20points.png)
-
-[Outline](https://asana.com/resources/story-points)
+[![Preview](./assets/story%20points.png)](https://asana.com/resources/story-points)
